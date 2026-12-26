@@ -3,8 +3,8 @@
 ## 1. Pré-requisitos e clone
 ```
 sudo pacman -S --needed git base-devel
-git clone https://github.com/kyra4code/mycustom_cachy-os.git
-cd mycustom_cachy-os
+git clone https://github.com/kyra4code/cachyos-setup-kyra.git
+cd cachyos-setup-kyra
 ```
 
 ## 2. Restaurar pacotes oficiais e AUR
