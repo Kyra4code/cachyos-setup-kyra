@@ -1,0 +1,29 @@
+# Restauração do CachyOS
+
+## 1. Pré-requisitos e clone
+```
+sudo pacman -S --needed git base-devel
+git clone https://github.com/kyra4code/mycustom_cachy-os.git
+cd mycustom_cachy-os
+```
+
+## 2. Restaurar pacotes oficiais e AUR
+### Pacotes Pacman
+```
+sudo pacman -Syu --needed - < pkgs/pacmanList.txt
+```
+### Pacotes Yay
+```
+paru -S --needed - < pkgs//AURList.txt
+```
+### Pacotes Flatpak
+```
+xargs -a packages/flatpak.txt flatpak install -y
+```
+
+## 3. Restaurar dotfiles
+"EM BREVE..."
+
+## 4. Reativar serviços
+Consulte `systemd_services/services-system.txt` e habilite os necessários com:
+sudo systemctl enable --now <servico>
