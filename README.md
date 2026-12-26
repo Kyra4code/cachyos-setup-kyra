@@ -14,7 +14,7 @@ sudo pacman -Syu --needed - < pkgs/pacmanList.txt
 ```
 ### Pacotes Yay
 ```
-paru -S --needed - < pkgs//AURList.txt
+yay -S --needed - < pkgs//AURList.txt
 ```
 ### Pacotes Flatpak
 ```
