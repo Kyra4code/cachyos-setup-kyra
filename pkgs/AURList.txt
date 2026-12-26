@@ -1,0 +1,2 @@
+clickr
+it87-dkms-git
