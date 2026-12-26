@@ -1,0 +1,37 @@
+UNIT FILE                          STATE   PRESET
+cachyos-iw-set-regdomain.path      enabled disabled
+grub-btrfs-snapper.path            enabled disabled
+ananicy-cpp.service                enabled disabled
+avahi-daemon.service               enabled disabled
+bluetooth.service                  enabled disabled
+coolercontrold.service             enabled disabled
+getty@.service                     enabled enabled
+greetd.service                     enabled disabled
+lactd.service                      enabled disabled
+NetworkManager-dispatcher.service  enabled disabled
+NetworkManager-wait-online.service enabled disabled
+NetworkManager.service             enabled disabled
+ollama.service                     enabled disabled
+systemd-oomd.service               enabled disabled
+systemd-resolved.service           enabled enabled
+systemd-timesyncd.service          enabled enabled
+ufw.service                        enabled disabled
+avahi-daemon.socket                enabled disabled
+systemd-factory-reset.socket       enabled enabled
+systemd-oomd.socket                enabled disabled
+systemd-pcrextend.socket           enabled enabled
+systemd-resolved-monitor.socket    enabled disabled
+systemd-resolved-varlink.socket    enabled disabled
+systemd-storage-block.socket       enabled enabled
+systemd-storage-fs.socket          enabled enabled
+systemd-sysext.socket              enabled enabled
+systemd-sysupdate.socket           enabled enabled
+systemd-userdbd.socket             enabled enabled
+remote-fs.target                   enabled enabled
+cachyos-rate-mirrors.timer         enabled disabled
+fstrim.timer                       enabled disabled
+logrotate.timer                    enabled disabled
+man-db.timer                       enabled disabled
+snapper-cleanup.timer              enabled disabled
+
+34 unit files listed.
