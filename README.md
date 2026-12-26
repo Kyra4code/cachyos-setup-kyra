@@ -22,7 +22,11 @@ xargs -a packages/flatpak.txt flatpak install -y
 ```
 
 ## 3. Restaurar dotfiles
-"EM BREVE..."
+```
+mkdir -p ~/.config
+cp /pkg_.config ~/.config
+cp /pkg_.raiz ~/
+```
 
 ## 4. Reativar serviços
 Consulte `systemd_services/services-system.txt` e habilite os necessários com:
