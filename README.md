@@ -30,7 +30,7 @@ cp -rv ~/cachyos-setup-kyra/pkg_.raiz/. ~/
 
 ## 4. Reativar serviços
 Consulte `systemd_services/services-system.txt` e habilite os necessários com:
-`sudo systemctl enable --now <servico>`
+```sudo systemctl enable --now <servico>```
 
 ## 5. Wallpapers animados
 Wallpapers animados estao no drive da conta princpcal e deve estar na pasta `~/Pictures/Wallpapers`
