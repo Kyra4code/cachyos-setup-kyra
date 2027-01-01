@@ -72,6 +72,7 @@ grub
 grub-btrfs-support
 grub-hook
 gst-libav
+gst-plugin-dav1d
 gst-plugin-pipewire
 gst-plugin-va
 gst-plugins-bad
@@ -84,6 +85,7 @@ hyprshot
 inetutils
 iwd
 jfsutils
+kio-admin
 kitty
 lact
 less
@@ -125,6 +127,8 @@ noto-fonts
 noto-fonts-cjk
 noto-fonts-emoji
 nss-mdns
+ntfs-3g
+ntfsprogs
 ollama
 ollama-vulkan
 opencl-mesa
