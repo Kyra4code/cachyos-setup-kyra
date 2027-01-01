@@ -14,11 +14,11 @@ sudo pacman -Syu --needed - < pkgs/pacmanList.txt
 ```
 ### Pacotes Yay
 ```
-yay -S --needed - < pkgs//AURList.txt
+yay -S --needed - < pkgs/AURList.txt
 ```
 ### Pacotes Flatpak
 ```
-xargs -a packages/flatpak.txt flatpak install -y
+xargs -a pkgs/flatpakList.txt flatpak install -y
 ```
 
 ## 3. Restaurar dotfiles

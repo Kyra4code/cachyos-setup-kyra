@@ -6,7 +6,6 @@
 - #### Ter o Hyprland como software grafico
 - #### Ter noctalia baixado no sistema
 
-
 ## Instalacao e dentre outros:
 
 ### Se deseja instalar em um sistema novo:
