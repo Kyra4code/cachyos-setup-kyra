@@ -2,7 +2,6 @@ app.zen_browser.zen
 com.spotify.Client
 com.stremio.Stremio
 com.vysp3r.ProtonPlus
-io.github.luohoa97.Cordial
 it.mijorus.gearlever
 org.gimp.GIMP
 org.kde.kdenlive

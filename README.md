@@ -1,36 +1,17 @@
-# Restauração do CachyOS
+# Backup do meu CachyOS
+- Esse repositorio tem como objetivo servir como um backup rapido de restauracao e de fazer apenas copiando comandos de arquivos markdown do meu github.
 
-## 1. Pré-requisitos e clone
-```
-sudo pacman -S --needed git base-devel
-git clone https://github.com/kyra4code/cachyos-setup-kyra.git
-cd cachyos-setup-kyra
-```
+## Requisitos de cachy-os para funcionar:
 
-## 2. Restaurar pacotes oficiais e AUR
-### Pacotes Pacman
-```
-sudo pacman -Syu --needed - < pkgs/pacmanList.txt
-```
-### Pacotes Yay
-```
-yay -S --needed - < pkgs//AURList.txt
-```
-### Pacotes Flatpak
-```
-xargs -a packages/flatpak.txt flatpak install -y
-```
+- #### Ter o Hyprland como software grafico
+- #### Ter noctalia baixado no sistema
 
-## 3. Restaurar dotfiles
-```
-mkdir -p ~/.config
-cp -rv ~/cachyos-setup-kyra/pkg_.config/* ~/.config/
-cp -rv ~/cachyos-setup-kyra/pkg_.raiz/. ~/
-```
 
-## 4. Reativar serviços
-Consulte `systemd_services/services-system.txt` e habilite os necessários com:
-sudo systemctl enable --now <servico>
+## Instalacao e dentre outros:
 
-## 5. Wallpapers animados
-Wallpapers animados estao no drive da conta princpcal e deve estar na pasta `~/Pictures/Wallpapers`
+### Se deseja instalar em um sistema novo:
+- [Instalacao](/docs/instalation.md)
+
+### Se deseja atualizar o repositorio com um sistema existente:
+
+- [Atualizar](/docs/update.md)
